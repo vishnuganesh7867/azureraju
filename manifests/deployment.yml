@@ -1,0 +1,19 @@
+apiVersion : apps/v1
+kind: Deployment
+metadata:
+  name: vishnuganeshazureraju 
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: vishnuganeshazureraju
+  template:
+    metadata:
+      labels:
+        app: vishnuganeshazureraju 
+    spec:
+      containers:
+        - name: vishnuganeshazureraju 
+          image: vishnuacr.azurecr.io/vishnuganeshazureraju
+          ports:
+          - containerPort: 8080
